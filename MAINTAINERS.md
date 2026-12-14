@@ -142,7 +142,7 @@ Maintainers who step down are recognized as Maintainer Emeritus:
 - See [SECURITY.md](SECURITY.md) for details
 
 ### For General Questions
-- **GitHub Issues**: [Project Issues](https://github.com/joewxboy/service-nginx/issues)
+- **GitHub Issues**: [Project Issues](https://github.com/open-horizon-services/service-nginx/issues)
 - **Open Horizon Slack**: [LF Edge Slack](https://lfedge.slack.com/)
 
 ## Acknowledgments

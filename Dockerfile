@@ -13,7 +13,7 @@ ARG SERVICE_VERSION=1.0.0
 LABEL maintainer="joe.pearson@us.ibm.com"
 LABEL version="${SERVICE_VERSION}"
 LABEL description="Open Horizon nginx service with customizable message"
-LABEL org.opencontainers.image.source="https://github.com/joewxboy/service-nginx"
+LABEL org.opencontainers.image.source="https://github.com/open-horizon-services/service-nginx"
 
 # Install envsubst for environment variable substitution
 RUN apt-get update && \

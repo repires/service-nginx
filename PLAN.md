@@ -70,7 +70,7 @@ service-nginx/
   "label": "Nginx Web Server",
   "description": "Simple nginx web server with customizable message",
   "public": true,
-  "documentation": "https://github.com/joewxboy/service-nginx",
+  "documentation": "https://github.com/open-horizon-services/service-nginx",
   "url": "service-nginx",
   "version": "1.0.0",
   "arch": "$ARCH",

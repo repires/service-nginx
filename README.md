@@ -45,7 +45,7 @@ export DOCKER_REGISTRY=<your-registry>  # e.g., docker.io/yourusername
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/joewxboy/service-nginx.git
+git clone https://github.com/open-horizon-services/service-nginx.git
 cd service-nginx
 ```
 
@@ -525,7 +525,7 @@ This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENS
 
 ## Support
 
-- **Issues**: [GitHub Issues](https://github.com/joewxboy/service-nginx/issues)
+- **Issues**: [GitHub Issues](https://github.com/open-horizon-services/service-nginx/issues)
 - **Documentation**: [Open Horizon Docs](https://open-horizon.github.io/)
 - **Community**: [Open Horizon Slack](https://lfedge.slack.com/)
 

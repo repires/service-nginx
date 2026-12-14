@@ -81,7 +81,7 @@ We welcome many types of contributions:
 
 2. **Add Upstream Remote**
    ```bash
-   git remote add upstream https://github.com/joewxboy/service-nginx.git
+   git remote add upstream https://github.com/open-horizon-services/service-nginx.git
    ```
 
 3. **Create a Branch**

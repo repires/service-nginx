@@ -585,7 +585,7 @@ See [CONTRIBUTORS.md](CONTRIBUTORS.md) for contribution guidelines.
 
 For agent integration questions:
 
-- **GitHub Issues**: [Report issues](https://github.com/joewxboy/service-nginx/issues)
+- **GitHub Issues**: [Report issues](https://github.com/open-horizon-services/service-nginx/issues)
 - **Email**: joe.pearson@us.ibm.com
 - **Community**: [Open Horizon Slack](https://lfedge.slack.com/)
 
